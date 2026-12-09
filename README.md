@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="approval-guard banner" width="100%">
+</p>
+
 # approval-guard
 
 **Stop an AI agent publishing the wrong draft.**
