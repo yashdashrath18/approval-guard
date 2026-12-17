@@ -22,6 +22,8 @@ Approval covers only what the user actually saw: exact text, exact media, accoun
 
 Copy [SKILL.md](SKILL.md) into your agent skills folder, or paste its rules into your agent instructions.
 
+See [EXAMPLES.md](EXAMPLES.md) for approval scenarios and the correct action for each one.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
